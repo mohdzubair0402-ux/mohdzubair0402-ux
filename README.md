@@ -18,7 +18,7 @@ I'm a Sales Operations & Revenue Analytics professional with 5+ years managing e
 - 🔭 Currently sharpening SQL, Power BI, and predictive modeling through applied projects
 - 🎯 Targeting: Customer Success · Sales/Revenue Operations · Business Analyst roles
 - 🌱 Background: 5+ years Dell Technologies (Enterprise Accounts) · Tech Mahindra (Technical Support)
-- 📍 Based in Hyderabad, India — open to remote/India-wide roles
+- 📍 Based in Hyderabad, India — open to Hyderabad/Remote India roles
 
 ---
 
